@@ -17,6 +17,7 @@ on:
       - "light/**"
       - "lcdeath/**"
       - "mockapp/**"
+      - "scootch/**"
       - ".github/workflows/deploy-cloudflare-pages.yml"
   workflow_dispatch:
 
@@ -56,6 +57,7 @@ jobs:
           cp -r light .cf-pages-deploy/light
           cp -r lcdeath .cf-pages-deploy/lcdeath
           cp -r mockapp .cf-pages-deploy/mockapp
+          cp -r scootch .cf-pages-deploy/scootch
 
       - name: Deploy to Cloudflare Pages
         env:
